@@ -3,7 +3,7 @@
 This repository contains the code for the numerical experiments of the paper
 
 _Natural Riemannian Non-Linear Conjugate Gradient Method_.
-N. Klug, H. Sato, A. Uschmajew. [arXiv XXXX](), 2026.
+N. Klug, H. Sato, A. Uschmajew. [arXiv 2612.45234](https://arxiv.org/abs/2612.45234), 2026.
 
 The experiments are implemented in Julia, mainly using the libraries [Manifolds.jl](https://github.com/JuliaManifolds/Manifolds.jl) and [Manopt.jl](https://github.com/JuliaManifolds/Manopt.jl). In particular, the code is based on the Manopt.jl implementation of the Riemannian [non-linear CG](https://manoptjl.org/stable/solvers/conjugate_gradient_descent/) algorithm.
 
